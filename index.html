@@ -1304,14 +1304,14 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 #showing-agenda .showing-steps>li::before{position:absolute;top:18px;left:18px}
 #showing-agenda .showing-steps>li h3{padding-left:48px;min-height:38px;margin-bottom:14px;line-height:1.35}
 #showing-agenda .showing-steps p{line-height:1.45}
-#showing-agenda .showing-steps>li:nth-child(5){grid-column:1 / -1;padding:20px 22px;background:linear-gradient(135deg,var(--burgundy),#49162e);border-color:var(--burgundy);color:var(--cream)}
-#showing-agenda .showing-steps>li:nth-child(5)::before{top:20px;left:22px;background:var(--gold);color:var(--burgundy)}
+#showing-agenda .showing-steps>li:nth-child(5){grid-column:1 / -1;padding:20px 22px;background:linear-gradient(90deg,rgba(206,47,120,.07),rgba(215,173,77,.06));border-color:var(--line);color:#4b3943;box-shadow:inset 4px 0 var(--magenta)}
+#showing-agenda .showing-steps>li:nth-child(5)::before{top:20px;left:22px;background:linear-gradient(135deg,var(--magenta),var(--burgundy));color:var(--cream)}
 #showing-agenda .showing-steps>li:nth-child(5)>div{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,1.4fr);gap:14px 24px;align-items:center}
-#showing-agenda .showing-steps>li:nth-child(5) h3{grid-column:1;grid-row:1;margin:0;color:var(--cream);display:flex;align-items:center}
-#showing-agenda .showing-steps>li:nth-child(5)>div>p{grid-column:2;grid-row:1;text-align:right;color:var(--cream)}
+#showing-agenda .showing-steps>li:nth-child(5) h3{grid-column:1;grid-row:1;margin:0;color:var(--burgundy);display:flex;align-items:center}
+#showing-agenda .showing-steps>li:nth-child(5)>div>p{grid-column:2;grid-row:1;text-align:right;color:#4b3943}
 #showing-agenda .agenda-screens{grid-column:1 / -1;grid-row:2;display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:12px}
-#showing-agenda .agenda-screens p{padding:14px;border:1px solid rgba(242,167,197,.3);border-radius:14px;background:rgba(242,167,197,.12);color:var(--cream)}
-#showing-agenda .agenda-screens strong{display:block;margin-bottom:8px;color:var(--gold);font-family:var(--heading)}
+#showing-agenda .agenda-screens p{padding:14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,253,251,.7);color:#4b3943}
+#showing-agenda .agenda-screens strong{display:block;margin-bottom:8px;color:var(--burgundy);font-family:var(--heading)}
 @media(max-width:1000px){
   #showing-agenda .showing-steps{gap:12px}
   #showing-agenda .showing-steps>li{padding:14px}
@@ -1356,8 +1356,14 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 #weekly-status-reports .report-week-health{width:22px;height:22px;flex:none;margin-left:auto;border-radius:50%;background:radial-gradient(circle at 68% 28%,#74ffa6 0%,#54ed91 28%,#48d68a 48%,#4cb490 73%,#3e9d81 100%);border:0;box-shadow:inset 2px 1px 4px rgba(255,255,255,.35),inset -1px -2px 3px rgba(24,119,88,.16)}
 #weekly-status-reports .report-workspace{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px;flex:1;min-height:0;padding-top:16px}
 #weekly-status-reports .report-section-rail{display:grid;grid-auto-rows:minmax(0,1fr);gap:6px;min-height:0}
-#weekly-status-reports .report-section-button{min-width:0;padding:6px 12px;border:1px solid transparent;border-radius:12px;text-align:left;background:transparent;color:var(--muted);font-size:.83rem;font-weight:900;line-height:1.25}
-#weekly-status-reports .report-section-button[aria-pressed="true"]{background:#f7e5ed;border-color:rgba(206,47,120,.2);color:var(--burgundy);box-shadow:inset 3px 0 var(--magenta)}
+#weekly-status-reports .report-section-button{position:relative;min-width:0;padding:6px 12px;border:1px solid transparent;border-radius:12px;text-align:left;background:transparent;color:var(--muted);font-size:.83rem;font-weight:900;line-height:1.25;transition:border-color .18s ease,background .18s ease,box-shadow .18s ease,transform .18s ease}
+#weekly-status-reports .report-section-button::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:999px;background:linear-gradient(180deg,var(--magenta),var(--gold));opacity:0;transition:opacity .18s ease}
+#weekly-status-reports .report-section-button:hover{border-color:rgba(206,47,120,.34);background:linear-gradient(180deg,#fffdfb,#fbf4ee);color:var(--text);transform:translateY(-2px);box-shadow:0 12px 28px rgba(33,24,32,.10)}
+#weekly-status-reports .report-section-button:hover::before,#weekly-status-reports .report-section-button[aria-pressed="true"]::before{opacity:1}
+#weekly-status-reports .report-section-button[aria-pressed="true"]{background:linear-gradient(180deg,#fffdfb,#fff2f7);border-color:var(--magenta);color:var(--burgundy);box-shadow:none}
+#weekly-status-reports .report-section-button[aria-pressed="true"]:hover{box-shadow:0 12px 28px rgba(33,24,32,.10)}
+#weekly-status-reports .report-section-button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#weekly-status-reports .report-section-button,#weekly-status-reports .report-section-button::before{transition:none}#weekly-status-reports .report-section-button:hover{transform:none}}
 #weekly-status-reports .report-reading-pane{display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0}
 #weekly-status-reports .report-pane-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none}
 #weekly-status-reports .report-pane-heading h3{margin:0;color:var(--burgundy);font-family:var(--heading);font-size:1.05rem;line-height:1.3}
@@ -1392,7 +1398,37 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 }
 
 </style>
-</head>
+
+<style id="test-plan-styles">
+#test-plans{background:var(--cream);color:var(--text);font-family:var(--body);border-color:var(--gold);font-size:1rem;line-height:1.7}
+#test-plans .test-plan-overview{margin:24px 0 0;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--magenta);border-radius:16px;background:linear-gradient(180deg,#fffdfb,#fbf4ee)}
+#test-plans h3{margin:0 0 6px;color:var(--burgundy);font-family:var(--heading);font-size:1.04rem;font-weight:700;line-height:1.7}
+#test-plans .test-plan-overview h3:not(:first-child){margin-top:14px}
+#test-plans p{margin:0;color:var(--muted);line-height:1.6}
+#test-plans .section-intro{margin-top:12px}
+#test-plans h2{font-family:var(--heading);font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.08;letter-spacing:-.035em}
+#test-plans .test-table-wrap{margin-top:22px;overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fffdfb}
+#test-plans table{width:100%;border-collapse:collapse;table-layout:fixed;font-family:var(--body);font-size:1rem;font-weight:400;line-height:1.7}
+#test-plans thead th{background:#a51f60;color:#fff;border-bottom:2px solid var(--gold);font-family:var(--heading);font-weight:900;text-align:left}
+#test-plans th,#test-plans td{padding:16px 13px;vertical-align:top;overflow-wrap:anywhere}
+#test-plans tbody th{font-family:var(--body);font-weight:400;text-align:left}
+#test-plans tbody tr+tr{border-top:1px solid var(--line)}
+#test-plans tbody tr:nth-child(even){background:var(--cream)}
+#test-plans .test-status{display:inline-block;padding:5px 10px;border:1px solid var(--gold);border-radius:999px;background:var(--cream);color:var(--burgundy);font-family:var(--heading);font-weight:900;font-size:.8rem}
+#test-plans .test-after{margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--magenta);border-radius:16px;background:linear-gradient(180deg,#fffdfb,#fbf4ee)}
+#test-plans .test-after h3{font-size:1.2rem;font-weight:900;margin-bottom:8px}
+#test-plans .test-after>p:not(.test-template){color:var(--burgundy)}
+#test-plans .test-template{margin-top:12px}
+#test-plans a{color:var(--burgundy);text-underline-offset:4px}
+#test-plans .test-template-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;padding:12px 20px;border:1px solid var(--gold);border-radius:14px;background:linear-gradient(135deg,#a72160,var(--burgundy));color:#fff8f2;font-family:var(--heading);font-weight:900;line-height:1.5;text-decoration:none;text-align:center;box-shadow:0 5px 15px rgba(111,23,50,.14)}
+#test-plans .test-template-button:hover{background:var(--burgundy)}
+#test-plans .test-table-wrap:focus-visible,#test-plans a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:800px){#test-plans table{min-width:880px}#test-plans .test-plan-overview,#test-plans .test-after{padding:16px}}
+</style>
+<style id="artifact-callout-styles">#change-log .change-goal,#test-plans .test-plan-overview,#test-plans .test-after{padding:18px 20px;border:0;border-left:4px solid var(--magenta);border-radius:0 18px 18px 0;background:linear-gradient(90deg,rgba(206,47,120,.07),rgba(215,173,77,.06));color:#4b3943;box-shadow:none}
+#change-log .change-goal h3,#test-plans .test-plan-overview h3,#test-plans .test-after h3{display:block;margin:0 0 5px;color:var(--burgundy);font-family:var(--heading);font-size:.82rem;font-weight:700;line-height:1.7;letter-spacing:.07em;text-transform:uppercase}
+#change-log .change-goal p,#test-plans .test-plan-overview p,#test-plans .test-after p{margin:0;color:#4b3943;font-family:var(--body);font-size:1rem;font-weight:400;line-height:1.7}
+#test-plans .test-plan-overview h3:not(:first-child){margin-top:14px}</style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to project content</a>
 <header class="topbar">
@@ -1421,6 +1457,7 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
       <a href="#showing-agenda">Demo Agenda</a>
       <a href="#change-log">Change Log</a>
       <a href="#weekly-status-reports">Weekly Status Reports</a>
+      <a href="#test-plans">Test Plans</a>
     </div>
   </nav>
 </header>
@@ -2202,13 +2239,21 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
     </details>
   </div>
 </div></section></div>
+<div class="slide-panel" data-slide-index="12" data-slide-id="test-plans" aria-hidden="true">
+<section class="section" id="test-plans"><div class="section-inner">
+<h2>Test Plans</h2>
+<div class="test-plan-overview"><h3>What we’re testing</h3><p>The appointment booking system, as it stands on Nov 30th</p><h3>Who tests it</h3><p>Our client, our team members, and at least one person outside the team (each teammate will ask a friend/family member to test the system).</p></div>
+<div class="test-table-wrap" role="region" aria-label="Week 13 test cases" tabindex="0"><table aria-label="Week 13 test cases and results"><colgroup><col style="width:8%"><col style="width:17%"><col style="width:25%"><col style="width:25%"><col style="width:10%"><col style="width:15%"></colgroup><thead><tr><th scope="col">Test Case</th><th scope="col">Screen</th><th scope="col">Test scenario</th><th scope="col">Expected result</th><th scope="col">Result</th><th scope="col">Notes</th></tr></thead><tbody><tr><th scope="row">1</th><td>Booking page</td><td>A first-time user books an appointment for knotless braids</td><td>The page shows the confirmation request has been sent to Maldora Beauty</td><td><span class="test-status">Pass</span></td><td>—</td></tr><tr><th scope="row">2</th><td>Calendar displays all appointments</td><td>The hairstylist can view all appointments on their calendar.</td><td>The calendar shows the correct date, time, and overall appointment details.</td><td><span class="test-status">Pass</span></td><td>—</td></tr><tr><th scope="row">3</th><td>Automated appointment confirmation</td><td>The hairstylist accepts an appointment, and the system sends an automated confirmation message to the customer confirming the appointment.</td><td>The page shows the automated message has been sent, and the customer receives a confirmation message.</td><td><span class="test-status">Pass</span></td><td>The prompt allows for the client to include a customized message.</td></tr><tr><th scope="row">4</th><td>Schedule editing</td><td>The hairstylist can edit their schedule for days they are available/not available</td><td>The calendar page shows the option to edit the schedule and mark certain dates/time as available</td><td><span class="test-status">Pass</span></td><td>—</td></tr></tbody></table></div>
+<div class="test-after"><h3>After testing</h3><p>All testing worked as expected.</p></div>
+<p class="test-template"><a class="test-template-button" href="https://docs.google.com/spreadsheets/d/1vQ6ySP0gqMFCySG64go4VBKhlV3_rYNxXU0CvthljO4/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View our template in Google Sheets <span aria-hidden="true">↗</span></a></p>
+</div></section></div>
 </div></div>
 </main>
 <div class="slide-controls" aria-label="Slide navigation">
   <button class="slide-nav-button" id="slidePrev" type="button">← Previous</button>
   <div class="slide-progress-wrap">
-    <span class="slide-counter" id="slideCounter">01 / 12</span>
-    <div class="slide-dots" id="slideDots"><button class="slide-dot active" type="button" data-go-slide="0" aria-label="Go to Project Artifact Site"></button><button class="slide-dot" type="button" data-go-slide="1" aria-label="Go to Meet the Team"></button><button class="slide-dot" type="button" data-go-slide="2" aria-label="Go to Project Goal & Scope"></button><button class="slide-dot" type="button" data-go-slide="3" aria-label="Go to Team Charter"></button><button class="slide-dot" type="button" data-go-slide="4" aria-label="Go to Client Overview"></button><button class="slide-dot" type="button" data-go-slide="5" aria-label="Go to Client Interview"></button><button class="slide-dot" type="button" data-go-slide="6" aria-label="Go to Personas"></button><button class="slide-dot" type="button" data-go-slide="7" aria-label="Go to Booking Process"></button><button class="slide-dot" type="button" data-go-slide="8" aria-label="Go to Prototype"></button><button class="slide-dot" type="button" data-go-slide="9" aria-label="Go to Demo Agenda"></button><button class="slide-dot" type="button" data-go-slide="10" aria-label="Go to Change Log"></button><button class="slide-dot" type="button" data-go-slide="11" aria-label="Go to Weekly Status Reports"></button></div>
+    <span class="slide-counter" id="slideCounter">01 / 13</span>
+    <div class="slide-dots" id="slideDots"><button class="slide-dot active" type="button" data-go-slide="0" aria-label="Go to Project Artifact Site"></button><button class="slide-dot" type="button" data-go-slide="1" aria-label="Go to Meet the Team"></button><button class="slide-dot" type="button" data-go-slide="2" aria-label="Go to Project Goal & Scope"></button><button class="slide-dot" type="button" data-go-slide="3" aria-label="Go to Team Charter"></button><button class="slide-dot" type="button" data-go-slide="4" aria-label="Go to Client Overview"></button><button class="slide-dot" type="button" data-go-slide="5" aria-label="Go to Client Interview"></button><button class="slide-dot" type="button" data-go-slide="6" aria-label="Go to Personas"></button><button class="slide-dot" type="button" data-go-slide="7" aria-label="Go to Booking Process"></button><button class="slide-dot" type="button" data-go-slide="8" aria-label="Go to Prototype"></button><button class="slide-dot" type="button" data-go-slide="9" aria-label="Go to Demo Agenda"></button><button class="slide-dot" type="button" data-go-slide="10" aria-label="Go to Change Log"></button><button class="slide-dot" type="button" data-go-slide="11" aria-label="Go to Weekly Status Reports"></button><button class="slide-dot" type="button" data-go-slide="12" aria-label="Go to Test Plans"></button></div>
   </div>
   <button class="slide-nav-button primary" id="slideNext" type="button">Next →</button>
 </div>
@@ -2768,5 +2813,6 @@ if('IntersectionObserver' in window){
   chooseWeek(0);
 })();
 </script>
+
 
 </body></html>
