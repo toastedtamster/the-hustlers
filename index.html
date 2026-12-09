@@ -1428,7 +1428,93 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 <style id="artifact-callout-styles">#change-log .change-goal,#test-plans .test-plan-overview,#test-plans .test-after{padding:18px 20px;border:0;border-left:4px solid var(--magenta);border-radius:0 18px 18px 0;background:linear-gradient(90deg,rgba(206,47,120,.07),rgba(215,173,77,.06));color:#4b3943;box-shadow:none}
 #change-log .change-goal h3,#test-plans .test-plan-overview h3,#test-plans .test-after h3{display:block;margin:0 0 5px;color:var(--burgundy);font-family:var(--heading);font-size:.82rem;font-weight:700;line-height:1.7;letter-spacing:.07em;text-transform:uppercase}
 #change-log .change-goal p,#test-plans .test-plan-overview p,#test-plans .test-after p{margin:0;color:#4b3943;font-family:var(--body);font-size:1rem;font-weight:400;line-height:1.7}
-#test-plans .test-plan-overview h3:not(:first-child){margin-top:14px}</style></head>
+#test-plans .test-plan-overview h3:not(:first-child){margin-top:14px}
+/* ===== Final product slide ===== */
+#final-product{background:transparent;border:0;box-shadow:none;overflow:visible}
+#final-product .fp-stage{position:relative;overflow:hidden;border-radius:30px;border:1px solid rgba(215,173,77,.34);color:var(--cream);box-shadow:0 24px 70px rgba(13,10,13,.28);background:radial-gradient(circle at 88% 12%,rgba(206,47,120,.30),transparent 32%),radial-gradient(circle at 6% 100%,rgba(111,23,50,.55),transparent 38%),linear-gradient(180deg,#0d0a0d,#150c12)}
+#final-product .fp-stage:before{content:"♡  ✦  ♡  ✦  ♡";position:absolute;right:30px;bottom:18px;color:rgba(215,173,77,.35);letter-spacing:.3em;font-size:.8rem}
+#final-product .fp-hero{display:grid;grid-template-columns:1.02fr .98fr;gap:46px;align-items:center;padding:52px 46px 46px}
+#final-product .fp-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;padding:8px 13px;border-radius:999px;border:1px solid rgba(215,173,77,.35);color:#f0d993;background:rgba(215,173,77,.06);font-family:var(--heading);font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+#final-product .fp-kicker:before{content:"♡";color:var(--pink)}
+#final-product h2{margin:0;font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",sans-serif;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:.95;letter-spacing:-.05em;color:var(--cream)}
+#final-product h2 span{color:var(--magenta)}
+#final-product .fp-copy{max-width:540px;margin:20px 0 0;color:#d9cbd2;font-size:1.04rem}
+#final-product .fp-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:28px}
+#final-product .fp-cta{display:inline-flex;align-items:center;gap:14px;padding:16px 24px;border-radius:999px;text-decoration:none;color:#fff8f2;font-family:var(--heading);font-weight:900;border:1px solid rgba(215,173,77,.68);background:linear-gradient(135deg,var(--magenta),var(--burgundy));box-shadow:0 14px 34px rgba(206,47,120,.28);transition:transform .18s ease,box-shadow .18s ease}
+#final-product .fp-cta:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(206,47,120,.4)}
+#final-product .fp-cta:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#final-product .fp-url{color:#dfcfad;font-family:var(--heading);font-weight:800;font-size:.9rem;text-decoration:none;border-bottom:1px dashed rgba(215,173,77,.5)}
+#final-product .fp-browser{position:relative;display:block;text-decoration:none;color:var(--text);border-radius:22px;overflow:hidden;background:#fffaf6;border:1px solid rgba(215,173,77,.5);box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(1.6deg);transition:transform .25s ease}
+#final-product .fp-browser:hover{transform:rotate(0) translateY(-4px)}
+#final-product .fp-browser:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+#final-product .fp-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#1a1016}
+#final-product .fp-bar i{width:10px;height:10px;border-radius:50%;background:#5c4651}
+#final-product .fp-bar i:first-child{background:var(--magenta)}#final-product .fp-bar i:nth-child(2){background:var(--gold)}
+#final-product .fp-addr{margin-left:8px;flex:1;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#e5d9df;font-size:.74rem;font-family:var(--body);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#final-product .fp-site{padding:0}
+#final-product .fp-site-head{padding:22px 20px 20px;text-align:center;background:#070707;border-bottom:1px solid rgba(215,173,77,.25)}
+#final-product .fp-crown{color:var(--gold);font-size:1.5rem;line-height:1}
+#final-product .fp-brand{margin:4px 0 0;color:var(--gold);font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:2rem;line-height:1}
+#final-product .fp-tag{margin:8px 0 0;color:#dfcfad;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+#final-product .fp-site-body{padding:18px 18px 20px}
+#final-product .fp-mini-label{display:block;margin-bottom:9px;color:var(--burgundy);font-family:var(--heading);font-weight:900;font-size:.66rem;letter-spacing:.09em;text-transform:uppercase}
+#final-product .fp-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#final-product .fp-chip{padding:11px 6px;border-radius:14px;text-align:center;background:linear-gradient(180deg,#fffdfb,#fbf4ee);border:1px solid rgba(111,23,50,.12);font-family:var(--heading);font-weight:800;font-size:.7rem;color:var(--burgundy);line-height:1.25}
+#final-product .fp-chip:before{content:"✦";display:block;color:var(--magenta);font-size:.7rem;margin-bottom:3px}
+#final-product .fp-book{margin-top:12px;display:block;text-align:center;padding:11px;border-radius:999px;background:linear-gradient(135deg,var(--magenta),var(--burgundy));color:#fff8f2;font-family:var(--heading);font-weight:900;font-size:.82rem;border:1px solid rgba(215,173,77,.6)}
+#final-product .fp-pay{margin:10px 0 0;text-align:center;color:var(--muted);font-size:.7rem}
+#final-product .fp-live{position:absolute;right:14px;top:50px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:var(--cream);color:var(--burgundy);font-family:var(--heading);font-weight:900;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#final-product .fp-live:before{content:"";width:7px;height:7px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 0 rgba(47,191,113,.6);animation:fpPulse 1.8s infinite}
+@keyframes fpPulse{70%{box-shadow:0 0 0 8px rgba(47,191,113,0)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0)}}
+#final-product .fp-journey{margin-top:30px;padding:30px 34px;border-radius:26px;background:#fffaf6;border:1px solid var(--line);box-shadow:var(--shadow)}
+#final-product .fp-journey h3,#final-product .fp-built h3{margin:0;font-family:var(--heading);font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.03em;color:var(--text)}
+#final-product .fp-journey .section-kicker,#final-product .fp-built .section-kicker{margin-bottom:6px}
+#final-product .fp-path{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:stretch;margin-top:20px}
+#final-product .fp-path-card{padding:22px;border-radius:21px;border:1px solid rgba(111,23,50,.11);background:linear-gradient(180deg,#fffdfb,#fbf4ee)}
+#final-product .fp-path-card.after{background:linear-gradient(160deg,#1a1016,#2a1220);color:#f6ebf0;border-color:rgba(215,173,77,.4)}
+#final-product .fp-path-card small{display:block;margin-bottom:6px;font-family:var(--heading);font-weight:900;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+#final-product .fp-path-card.after small{color:var(--gold)}
+#final-product .fp-path-card strong{display:block;font-family:var(--heading);font-size:1.15rem;color:var(--burgundy)}
+#final-product .fp-path-card.after strong{color:var(--pink)}
+#final-product .fp-path-card p{margin:8px 0 0;font-size:.93rem;color:#4b3943}
+#final-product .fp-path-card.after p{color:#d9cbd2}
+#final-product .fp-arrow{display:grid;place-items:center;color:var(--magenta);font-size:1.6rem}
+#final-product .fp-built{margin-top:22px;padding:30px 34px;border-radius:26px;background:#fffaf6;border:1px solid var(--line);box-shadow:var(--shadow)}
+#final-product .fp-built-intro{max-width:760px;margin:10px 0 0;color:var(--muted)}
+#final-product .fp-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+#final-product .fp-feature{padding:20px;border-radius:20px;border:1px solid rgba(111,23,50,.11);background:linear-gradient(180deg,#fffdfb,#fbf4ee);transition:transform .18s ease,border-color .18s ease}
+#final-product .fp-feature:hover{transform:translateY(-3px);border-color:rgba(206,47,120,.36)}
+#final-product .fp-feature:before{content:"✦";display:block;color:var(--magenta);margin-bottom:7px}
+#final-product .fp-feature strong{display:block;font-family:var(--heading);color:var(--burgundy);font-size:1rem;margin-bottom:5px}
+#final-product .fp-feature span{display:block;font-size:.88rem;color:var(--muted);line-height:1.55}
+#final-product .fp-feature.tested{background:linear-gradient(160deg,#1a1016,#2a1220);border-color:rgba(215,173,77,.4)}
+#final-product .fp-feature.tested:before{content:"♡";color:var(--gold)}
+#final-product .fp-feature.tested strong{color:var(--pink)}#final-product .fp-feature.tested span{color:#d9cbd2}
+#final-product .fp-thanks{margin-top:22px;text-align:center;padding:30px 20px;border-radius:26px;background:#070707;border:1px solid rgba(215,173,77,.3);color:var(--cream)}
+#final-product .fp-thanks .fp-crown{margin-bottom:4px}
+#final-product .fp-thanks p{margin:6px auto 0;max-width:620px;color:#dfcfad}
+#final-product .fp-thanks strong{display:block;color:var(--gold);font-family:Georgia,"Times New Roman",serif;font-size:1.7rem}
+@media(max-width:900px){#final-product .fp-hero{grid-template-columns:1fr;gap:34px;padding:38px 26px 42px}#final-product .fp-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#final-product .fp-browser{max-width:520px;margin:auto}}
+@media(max-width:640px){#final-product .fp-path{grid-template-columns:1fr}#final-product .fp-arrow{transform:rotate(90deg)}#final-product .fp-feature-grid{grid-template-columns:1fr}#final-product .fp-journey,#final-product .fp-built{padding:24px 20px}#final-product .fp-hero{padding:32px 20px 38px}}
+@media(prefers-reduced-motion:reduce){#final-product .fp-browser,#final-product .fp-cta,#final-product .fp-feature{transition:none}#final-product .fp-live:before{animation:none}#final-product .fp-browser{transform:none}}
+
+/* ===== Thank-you slide ===== */
+#thank-you{background:transparent;border:0;box-shadow:none;overflow:visible}
+#thank-you .ty-stage{position:relative;overflow:hidden;min-height:calc(100vh - 72px - 170px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 28px;border-radius:30px;border:1px solid rgba(215,173,77,.34);color:var(--cream);box-shadow:0 24px 70px rgba(13,10,13,.28);background:radial-gradient(circle at 85% 10%,rgba(206,47,120,.30),transparent 34%),radial-gradient(circle at 10% 100%,rgba(111,23,50,.55),transparent 40%),linear-gradient(180deg,#0d0a0d,#150c12)}
+#thank-you .ty-crown{color:var(--gold);font-size:2.4rem;line-height:1;margin-bottom:14px}
+#thank-you .fp-kicker{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:8px 13px;border-radius:999px;border:1px solid rgba(215,173,77,.35);color:#f0d993;background:rgba(215,173,77,.06);font-family:var(--heading);font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+#thank-you .fp-kicker:before{content:"♡";color:var(--pink)}
+#thank-you h2{margin:0;font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",sans-serif;font-size:clamp(2.4rem,6vw,4.8rem);line-height:1;letter-spacing:-.05em;color:var(--cream)}
+#thank-you h2 span{display:block;margin-top:6px;color:var(--gold);font-family:Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+#thank-you .ty-copy{max-width:620px;margin:22px 0 0;color:#d9cbd2;font-size:1.06rem}
+#thank-you .ty-orn{margin-top:26px;color:var(--gold);letter-spacing:.3em}
+#thank-you .ty-team{margin:10px 0 0;color:#dfcfad;font-family:var(--heading);font-weight:900;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:640px){#thank-you .ty-stage{padding:44px 20px}}
+
+#final-product .fp-stage{min-height:calc(100vh - 72px - 170px);display:flex;flex-direction:column;justify-content:center}
+#final-product .fp-hero{width:100%}
+@media(max-width:900px){#final-product .fp-stage{min-height:0}}
+</style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to project content</a>
 <header class="topbar">
@@ -1458,6 +1544,8 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
       <a href="#change-log">Change Log</a>
       <a href="#weekly-status-reports">Weekly Status Reports</a>
       <a href="#test-plans">Test Plans</a>
+      <a href="#final-product">Final Product</a>
+      <a href="#thank-you">Thank You</a>
     </div>
   </nav>
 </header>
@@ -2200,7 +2288,7 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 <section class="section" id="weekly-status-reports"><div class="section-inner">
   <h2>Weekly Status Reports</h2>
   <div class="weekly-report-list mt">
-    <!-- Add future report details blocks here, newest week first. -->
+    <!-- Add future report details blocks here. Week tabs are sorted automatically. -->
     <details class="weekly-report" open>
       <summary><span class="report-week">Week 10<span class="report-byline">Report Author: Thelma</span></span><span class="report-health">On track</span></summary>
       <div class="weekly-report-body">
@@ -2253,6 +2341,19 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 <details class="report-topic"><summary>TEAM REFLECTION</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>What We Learned</dt><dd>We learned how to configure certain business settings, like customer profile and calendar settings, from the backend of the website. We also learned more about what our client wanted related to different policies, which we have posted on our website.</dd></div></dl></div></details>
       </div>
     </details>
+    <details class="weekly-report">
+      <summary><span class="report-week">Week 15<span class="report-byline">Report Author: Tamie</span></span><span class="report-health">On track</span></summary>
+      <div class="weekly-report-body">
+<details class="report-topic"><summary>BASIC INFORMATION</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>Reporting Period</dt><dd>Week 15</dd></div><div><dt>Report Author</dt><dd>Tamie</dd></div><div><dt>Project Goal</dt><dd>Our goal is to help Maldora Beauty streamline its booking system, and we&#x27;ll know we&#x27;ve succeeded when its clients are more satisfied with their booking experience - and the solution should also work for other service providers who face the same problem</dd></div></dl></div></details>
+<details class="report-topic"><summary>PROJECT HEALTH</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>Project health</dt><dd>On track</dd></div><div><dt>Executive Summary</dt><dd>The project is on track, with the project in &quot;code freeze&quot; and the team focusing primarily on other related assignments. This week, the team met to discuss and plan the two video presentations. The team has developed an outline and defined roles for each video and will record and edit them from now through next week.</dd></div></dl></div></details>
+<details class="report-topic"><summary>ACCOMPLISHMENTS THIS WEEK</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>Video Outlines &amp; Assignments <span class="report-owner">Owner: Nontanee</span></dt><dd>Presented video outlines and member assignments</dd></div></dl></div></details>
+<details class="report-topic"><summary>PLAN FOR NEXT WEEK</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>10-Minute Video <span class="report-owner">Owner: Team</span></dt><dd>Continue working on the 10 minute video</dd></div><div><dt>2-Minute Marketing Video <span class="report-owner">Owner: Team</span></dt><dd>Continue working on the 2 minute marketing video</dd></div></dl></div></details>
+<details class="report-topic"><summary>CLIENT INTERACTIONS</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>Client Contact This Period</dt><dd>None this week.</dd></div></dl></div></details>
+<details class="report-topic"><summary>ISSUES, RISKS &amp; BLOCKERS</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>Risks</dt><dd>None</dd></div><div><dt>Blockers</dt><dd>None</dd></div></dl></div></details>
+<details class="report-topic"><summary>DESIGN PRINCIPLES CHECK</summary><div class="report-topic-body"><ul class="report-principles"><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>1. Design meaningful systems</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>2. User-first design</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>3. Remember the why</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>4. Everything on the screen is intentional</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>5. Accessibility as a foundation</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>6. Look, presentation and content</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>7. Consistency</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>8. Error prevention and recovery</span></li><li><span class="principle-mark" role="img" aria-label="Checked">☑</span><span>9. Creative exploration</span></li></ul></div></details>
+<details class="report-topic"><summary>TEAM REFLECTION</summary><div class="report-topic-body"><dl class="report-fields"><div><dt>What We Learned</dt><dd>We learned how to effectively structure and present our product and project timeline in two video formats: one documenting our journey and one marketing. If we were to do something differently, one suggestion is for each member to provide example videos for inspiration on how the team can conduct their video presentations.</dd></div></dl></div></details>
+      </div>
+    </details>
   </div>
 </div></section></div>
 <div class="slide-panel" data-slide-index="12" data-slide-id="test-plans" aria-hidden="true">
@@ -2263,13 +2364,54 @@ body.prototype-fullscreen #prototype .proto-body{display:block}
 <div class="test-after"><h3>After testing</h3><p>All testing worked as expected.</p></div>
 <p class="test-template"><a class="test-template-button" href="https://docs.google.com/spreadsheets/d/1vQ6ySP0gqMFCySG64go4VBKhlV3_rYNxXU0CvthljO4/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View our template in Google Sheets <span aria-hidden="true">↗</span></a></p>
 </div></section></div>
+
+<div class="slide-panel" data-slide-index="13" data-slide-id="final-product" aria-hidden="true">
+<section class="section" id="final-product">
+  <div class="fp-stage">
+    <div class="fp-hero">
+      <div>
+        <div class="fp-kicker">Final Product</div>
+        <h2>Booking, <span>made simple.</span></h2>
+        <p class="fp-copy">What started as Instagram messages and a Google Form is now one clear booking experience. Clients choose a style, request a time, and receive a confirmation, while Maldora Beauty manages it all in one place.</p>
+        <div class="fp-cta-row">
+          <a class="fp-cta" href="https://maldora-beauty.square.site/" target="_blank" rel="noopener noreferrer">Visit the live site <span aria-hidden="true">↗</span></a>
+          <a class="fp-url" href="https://maldora-beauty.square.site/" target="_blank" rel="noopener noreferrer">maldora-beauty.square.site</a>
+        </div>
+      </div>
+      <a class="fp-browser" href="https://maldora-beauty.square.site/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Maldora Beauty booking site (opens in a new tab)">
+        <span class="fp-live">Live</span>
+        <div class="fp-bar" aria-hidden="true"><i></i><i></i><i></i><span class="fp-addr">maldora-beauty.square.site</span></div>
+        <div class="fp-site" aria-hidden="true">
+          <div class="fp-site-head"><div class="fp-crown">♕</div><p class="fp-brand">Maldora Beauty</p><p class="fp-tag">Home-service hair styling</p></div>
+          <div class="fp-site-body">
+            <span class="fp-mini-label">Choose your style</span>
+            <div class="fp-chips"><div class="fp-chip">Knotless Braids</div><div class="fp-chip">Box Braids</div><div class="fp-chip">French Curl Braids</div></div>
+            <span class="fp-book">Book an appointment</span>
+            <p class="fp-pay">You’ll receive a confirmation once your appointment is accepted</p>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+</section></div>
+
+<div class="slide-panel" data-slide-index="14" data-slide-id="thank-you" aria-hidden="true">
+<section class="section" id="thank-you">
+  <div class="ty-stage">
+    <h2>Thank you, <span>Maldora Beauty</span></h2>
+    <p class="ty-copy">Thank you for partnering with us on this project. We hope the new booking experience makes appointments easier for you and your clients.</p>
+    <div class="ty-orn" aria-hidden="true">♡ &nbsp;✦&nbsp; ♡ &nbsp;✦&nbsp; ♡</div>
+    <p class="ty-team">The Hustlers</p>
+  </div>
+</section></div>
 </div></div>
 </main>
 <div class="slide-controls" aria-label="Slide navigation">
   <button class="slide-nav-button" id="slidePrev" type="button">← Previous</button>
   <div class="slide-progress-wrap">
-    <span class="slide-counter" id="slideCounter">01 / 13</span>
-    <div class="slide-dots" id="slideDots"><button class="slide-dot active" type="button" data-go-slide="0" aria-label="Go to Project Artifact Site"></button><button class="slide-dot" type="button" data-go-slide="1" aria-label="Go to Meet the Team"></button><button class="slide-dot" type="button" data-go-slide="2" aria-label="Go to Project Goal & Scope"></button><button class="slide-dot" type="button" data-go-slide="3" aria-label="Go to Team Charter"></button><button class="slide-dot" type="button" data-go-slide="4" aria-label="Go to Client Overview"></button><button class="slide-dot" type="button" data-go-slide="5" aria-label="Go to Client Interview"></button><button class="slide-dot" type="button" data-go-slide="6" aria-label="Go to Personas"></button><button class="slide-dot" type="button" data-go-slide="7" aria-label="Go to Booking Process"></button><button class="slide-dot" type="button" data-go-slide="8" aria-label="Go to Prototype"></button><button class="slide-dot" type="button" data-go-slide="9" aria-label="Go to Demo Agenda"></button><button class="slide-dot" type="button" data-go-slide="10" aria-label="Go to Change Log"></button><button class="slide-dot" type="button" data-go-slide="11" aria-label="Go to Weekly Status Reports"></button><button class="slide-dot" type="button" data-go-slide="12" aria-label="Go to Test Plans"></button></div>
+    <span class="slide-counter" id="slideCounter">01 / 15</span>
+    <div class="slide-dots" id="slideDots"><button class="slide-dot active" type="button" data-go-slide="0" aria-label="Go to Project Artifact Site"></button><button class="slide-dot" type="button" data-go-slide="1" aria-label="Go to Meet the Team"></button><button class="slide-dot" type="button" data-go-slide="2" aria-label="Go to Project Goal & Scope"></button><button class="slide-dot" type="button" data-go-slide="3" aria-label="Go to Team Charter"></button><button class="slide-dot" type="button" data-go-slide="4" aria-label="Go to Client Overview"></button><button class="slide-dot" type="button" data-go-slide="5" aria-label="Go to Client Interview"></button><button class="slide-dot" type="button" data-go-slide="6" aria-label="Go to Personas"></button><button class="slide-dot" type="button" data-go-slide="7" aria-label="Go to Booking Process"></button><button class="slide-dot" type="button" data-go-slide="8" aria-label="Go to Prototype"></button><button class="slide-dot" type="button" data-go-slide="9" aria-label="Go to Demo Agenda"></button><button class="slide-dot" type="button" data-go-slide="10" aria-label="Go to Change Log"></button><button class="slide-dot" type="button" data-go-slide="11" aria-label="Go to Weekly Status Reports"></button><button class="slide-dot" type="button" data-go-slide="12" aria-label="Go to Test Plans"></button><button class="slide-dot" type="button" data-go-slide="13" aria-label="Go to Final Product"></button><button class="slide-dot" type="button" data-go-slide="14" aria-label="Go to Thank You"></button></div>
   </div>
   <button class="slide-nav-button primary" id="slideNext" type="button">Next →</button>
 </div>
@@ -2707,7 +2849,7 @@ if('IntersectionObserver' in window){
     author:report.querySelector('.report-byline').textContent,
     health:report.querySelector('.report-health').textContent,
     topics:[...report.querySelectorAll('.report-topic')]
-  }));
+  })).sort((left, right) => right.week.localeCompare(left.week, 'en', { numeric: true }));
   const archive=document.createElement('div');archive.className='report-archive';
   const tabs=document.createElement('div');tabs.className='report-week-tabs';tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Weekly reports');
   const workspace=document.createElement('div');workspace.className='report-workspace';workspace.id='weekly-report-workspace';workspace.setAttribute('role','tabpanel');
